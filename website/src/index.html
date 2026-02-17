@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../static/styles/global.css">
+  <link rel="stylesheet" href="../static/styles/pages/home.css">
+  <link rel="stylesheet" href="../static/styles/components/service-card.css">
+  <link rel="stylesheet" href="../static/styles/components/review-card.css">
+  <script src="../static/scripts/parallexEffect.js"></script>
+  <script src="../static/scripts/load-reviews.js"></script>
+  <title>Home</title>
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <div class="header">
+      <div id="left-align">
+        <img src="../static/images/logo.svg" class="logo">
+        <h1>Rockbuster Contracting</h1>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a class="button" href="./index.html">Home</a></li>
+          <li><a class="button" href="about.html">About</a></li>
+          <li><a class="button" href="services.html">Services</a></li>
+          <li><a class="button" href="portfolio.html">Portfolio</a></li>
+          <li><a class="button" href="faq.html">FAQ</a></li>
+          <li><a class="primary-button" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container">
+      <div class="parallax-container" id="backdrop" data-speed="0.65">
+        <img src="../static/images/flatbedColorCorrected.jpg" class="parallax-img">
+      </div>
+
+      <div id="mission-statement">
+        <div id="mission-parallax-container" class="parallax-container" data-speed="0.5">
+          <img src="../static/images/rockbusting.jpg" id="mission-img" class="parallax-img">
+        </div>
+
+        <div id="mission-text">
+          <h1>Our Mission</h1>
+          <p>RockBuster Contracting's mission is to provide expert, personalized construction services in the Bancroft
+            and Hastings Highlands area. As a growing business, we are dedicated to delivering a range of specialized
+            services, from rock busting and excavation to site preparation and construction, with the highest standards
+            of safety and professionalism. Our commitment is to our clients, to whom we promise quality workmanship,
+            transparent communication, and unwavering dedication to their construction needs.</p>
+          <a class="primary-button" href="./about.html">More About Us</a>
+        </div>
+      </div>
+
+      <div id="services" class="secondary-section">
+        <h1>Our Services Include</h1>
+        <div id="card-container">
+          <div class="card">
+            <img src="../static/images/driveway.jpg">
+            <h3>Driveway Installation</h3>
+          </div>
+
+          <div class="card">
+            <img src="../static/images/rockbusting.jpg">
+            <h3>Rock Busting</h3>
+          </div>
+
+          <div class="card">
+            <img src="../static/images/residential.jpeg">
+            <h3>Residential Construction</h3>
+          </div>
+        </div>
+
+        <a class="primary-button" href="./services.html">See All Services</a>
+
+      </div>
+    </div>
+
+    <div id="reviews">
+      <h1>Satisfied Customers</h1>
+
+      <div id="reviews-carusel">
+        <div class="review-card">
+          <div class="user-info">
+            <img src="../static/images/placeholder_person.jpeg">
+            <div class="user-name">
+              <h3>Nancy M.</h3>
+              <p>April 2025</p>
+            </div>
+          </div>
+
+          <div class="stars">
+            <a>★</a><a>★</a><a>★</a><a>★</a><a>★</a>
+          </div>
+          <p>"Dan was professional and knowledgeable beyond our expectations. He totally committed himself from start to
+            finish, We wholeheartedly recommend him."</p>
+        </div>
+
+        <div class="review-card">
+          <div class="user-info">
+            <img src="../static/images/placeholder_person.jpeg">
+            <div class="user-name">
+              <h3>Alex R.</h3>
+              <p>May 2025</p>
+            </div>
+          </div>
+
+          <div class="stars">
+            <a>★</a><a>★</a><a>★</a><a>★</a><a>★</a>
+          </div>
+          <p>"I recently hired Rockbuster Contracting for an excavation project, and I must say they did a good job. The
+            team was professional and completed the work within the expected timeframe. They were attentive to detail
+            and ensured everything was done properly. I'm satisfied with their services and would consider hiring them
+            again in the future."</p>
+        </div>
+
+        <div class="review-card">
+          <div class="user-info">
+            <img src="../static/images/placeholder_person.jpeg">
+            <div class="user-name">
+              <h3>Jason M.</h3>
+              <p>June 2024</p>
+            </div>
+          </div>
+
+          <div class="stars">
+            <a>★</a><a>★</a><a>★</a><a>★</a><a>★</a>
+          </div>
+
+          <p>"Rockbuster Contracting went above and beyond for my foundation excavation project. Their team's expertise
+            and attention to detail were outstanding. They tackled challenging soil conditions with ease and provided
+            valuable solutions. Highly recommended for any construction project!"</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:123gmail.com">123gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <a href="tel:+123456789">+1 (123)-456-789</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

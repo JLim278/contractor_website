@@ -1,0 +1,164 @@
+:root {
+    --text-50: #f1f3f3;
+    --text-100: #e3e8e8;
+    --text-200: #c8d0d0;
+    --text-300: #acb9b9;
+    --text-400: #91a1a1;
+    --text-500: #758a8a;
+    --text-600: #5e6e6e;
+    --text-700: #465353;
+    --text-800: #2f3737;
+    --text-900: #171c1c;
+    --text-950: #0c0e0e;
+
+    --background-50: #f2f2f2;
+    --background-100: #e6e6e6;
+    --background-200: #cccccc;
+    --background-300: #b3b3b3;
+    --background-400: #999999;
+    --background-500: #808080;
+    --background-600: #666666;
+    --background-700: #4d4d4d;
+    --background-800: #333333;
+    --background-900: #1a1a1a;
+    --background-950: #0d0d0d;
+
+    --primary-50: #f1f3f4;
+    --primary-100: #e3e7e8;
+    --primary-200: #c6cfd2;
+    --primary-300: #aab7bb;
+    --primary-400: #8e9fa4;
+    --primary-500: #71878e;
+    --primary-600: #5b6c71;
+    --primary-700: #445155;
+    --primary-800: #2d3639;
+    --primary-900: #171b1c;
+    --primary-950: #0b0d0e;
+
+    --secondary-50: #f1f1f4;
+    --secondary-100: #e3e3e8;
+    --secondary-200: #c6c7d2;
+    --secondary-300: #aaabbb;
+    --secondary-400: #8e8fa4;
+    --secondary-500: #71738e;
+    --secondary-600: #5b5c71;
+    --secondary-700: #444555;
+    --secondary-800: #2d2e39;
+    --secondary-900: #17171c;
+    --secondary-950: #0b0b0e;
+
+    --accent-50: #f1f1f4;
+    --accent-100: #e4e3e8;
+    --accent-200: #c9c6d2;
+    --accent-300: #aeaabb;
+    --accent-400: #938ea4;
+    --accent-500: #78718e;
+    --accent-600: #605b71;
+    --accent-700: #484455;
+    --accent-800: #302d39;
+    --accent-900: #18171c;
+    --accent-950: #0c0b0e;
+
+    --text: #f1f3f3;
+    --background: #111111;
+    --primary: #abb7bb;
+    --secondary: #4a4b5c;
+    --accent: #8d889f;
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url(../fonts/Inter-Regular.woff2);
+}
+
+@font-face {
+    font-family: 'Heebo';
+    src: url(../fonts/Heebo-VariableFont_wght.ttf);
+}
+
+body {
+    font-family: 'Heebo', Impact;
+    color: var(--text);
+    background-color: var(--background);
+    margin: 0;
+}
+
+input, textarea {
+    background-color: var(--background-800);
+    border: 1px solid var(--background-700);
+    padding: 10px;
+    color: var(--text-50);
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--primary-400);
+}
+
+button.primary {
+    background-color: var(--primary-500);
+    color: var(--background-900);
+    border: 1px solid var(--primary-400);
+    padding: 12px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.pane {
+    background-color: var(--background-900);
+    border: 1px solid var(--background-800);
+}
+
+.header {
+    padding-inline: 16px;
+}
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.side-panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    gap: 10px;
+    padding: 30px;
+}
+
+i, a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.primary-content {
+    flex: 2.5;
+    margin: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.inspector {
+    flex: 1;
+    display: flex;
+    margin: 20px;
+    margin-left: 0;
+    padding: 20px;
+}
+
+button {
+    color: var(--text-100);
+    padding: 10px;
+    background-color: var(--background-800);
+    border: 1px solid var(--background-700);
+}
+button:active {
+    background-color: var(--background-700);
+}

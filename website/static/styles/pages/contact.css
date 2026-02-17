@@ -1,0 +1,48 @@
+#contact-container {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    margin-block: 100px;
+}
+
+.contact-info {
+    min-width: 300px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.inline-group {
+    display: flex;
+    gap: 30px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    border: none;
+    border-bottom: 1.5px solid var(--background-800);
+    font-size: 16px;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-bottom: 2px solid var(--background-950);
+}
+
+label {
+    font-size: 15px;
+    color: var(--text-800);
+}

@@ -1,0 +1,72 @@
+img.backdrop {
+    width: 100%;
+}
+
+#backdrop {
+    height: 100vh;
+}
+
+#services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding-block: 30px;
+    text-align: center;
+}
+
+#card-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#mission-statement {
+    margin: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+#mission-statement .parallax-container {
+    aspect-ratio: 4/2.5;
+    width: 40vw;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+#mission-text p {
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+#mission-img {
+    width: 100%;
+    height: 120%;
+}
+
+#reviews {
+    display: flex;
+    flex-direction: column;
+    padding-block: 30px;
+    align-items: center;
+}
+
+#reviews-carusel {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+}
+
+@media(max-width: 1200px) {
+    #mission-parallax-container {
+        display: none;
+    }
+}

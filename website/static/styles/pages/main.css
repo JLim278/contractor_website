@@ -1,0 +1,29 @@
+:root {
+    --color1: #F8F3D9;
+    --color2: #EBE5C2;
+    --color3: #B9B28A;
+    --color3_5: #797155;
+    --color4: #504B38;
+
+}
+
+body {
+    font-family: Comfortaa;
+}
+
+.header {
+    display: flex;
+    background-color: var(--color1);
+    color: var(--color2);
+}
+
+h1 {
+    color: var(--color4);
+}
+
+ul.buttons {
+    display: flex;
+    align-items: space-evenly;
+    list-style: none;
+    color: var(--color3_5);
+}

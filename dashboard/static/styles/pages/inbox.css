@@ -1,0 +1,41 @@
+#inbox-grid {
+    margin-right: 20px;
+}
+
+.form-card {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding-inline: 20px;
+}
+
+.form-card .left-align {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-card .right-align {
+    align-content: center;
+}
+
+.inline {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+#inbox-grid {
+    flex-direction: column;
+    align-content: start;
+    gap: 15px;
+}
+
+#inspector {
+    display: flex;
+    flex-direction: column;
+    align-content: start;
+    gap: 10px;
+}

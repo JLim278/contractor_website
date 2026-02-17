@@ -1,0 +1,14 @@
+#services {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+#services-grid {
+    margin-inline: 30px;
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    row-gap: 5rem;
+    gap: 5rem;
+}

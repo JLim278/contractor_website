@@ -1,0 +1,28 @@
+.login-container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-pane {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    background-color: var(--background-900);
+    justify-content: center;
+    text-align: center;
+    border: 1px solid var(--background-800);
+}
+
+.login-pane h1 {
+    margin-block: 0;
+}
+
+#login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
